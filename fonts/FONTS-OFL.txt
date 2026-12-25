@@ -1,0 +1,3 @@
+Sora（Sora-wght.sub.woff2）© The Sora Project Authors — SIL Open Font License 1.1
+LINE Seed TW（LINESeedTW-Rg/Bd.sub.woff2，Big5 常用字子集）© LY Corporation — SIL Open Font License 1.1
+授權全文：https://scripts.sil.org/OFL 。子集化屬修改版，以 "MH Sora" / "MH LINESeed" 名稱使用。
